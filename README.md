@@ -88,4 +88,4 @@ The project focuses on historical risk analysis, not predicting the default prob
 
 This project strengthened my practical understanding of end-to-end data workflows, data transformation, dimensional modelling, and business-focused analytics using Microsoft Fabric and Power BI.
 
-#Project Video- https://www.linkedin.com/feed/update/urn:li:activity:7532122291699367937/
+# Project Video- https://www.linkedin.com/feed/update/urn:li:activity:7532122291699367937/
